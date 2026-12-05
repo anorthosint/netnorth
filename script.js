@@ -248,7 +248,7 @@
   let pendingEditingCaretCoords = null;
   let confirmCallback = null;
   let localStorageAvailable = true;
-  let autoArrangeEnabled = true;
+  let autoArrangeEnabled = false;
   // Project-scoped defaults affect only newly created text nodes. Per-node edits
   // intentionally do not mutate these defaults.
   let defaultTextNodeHasBorder = false;
@@ -9829,16 +9829,16 @@
     });
     try {
       applyTheme(localStorage.getItem(THEME_KEY) || 'light', false);
-      autoArrangeEnabled = localStorage.getItem(AUTO_ARRANGE_KEY) !== '0';
+      autoArrangeEnabled = localStorage.getItem(AUTO_ARRANGE_KEY) === '1';
       emptyHintDismissed = localStorage.getItem(EMPTY_HINT_DISMISSED_KEY) === '1';
       projectViewMode = normalizeProjectViewMode(localStorage.getItem(PROJECT_VIEW_KEY) || 'list');
     } catch (_) {
       applyTheme('light', false);
-      autoArrangeEnabled = true;
+      autoArrangeEnabled = false;
     }
   } else {
     applyTheme('light', false);
-    autoArrangeEnabled = true;
+    autoArrangeEnabled = false;
   }
   updateProjectViewSwitcher();
   updateAutoArrangeChoice();
