@@ -9,7 +9,11 @@ NetNorth -
 3. Форматирование: изменение цвета текста, подчеркивание, выделение маркером.
 4. Сохранение проектов: проекты сохраняются в главном меню.
 5. Экспорт и импорт: сохранение проекта в JSON, также форматы PNG/JPG. 
-6. Анимация построения графов: эта функция нужна, чтобы посмотреть всю проделанную работу в ускоренном режиме. 
+6. Анимация построения графов: эта функция нужна, чтобы посмотреть всю проделанную работу в ускоренном режиме.
+
+   https://anorthosint.github.io/netnorth/
+   https://anorthosint.github.io/netnorth/
+   https://anorthosint.github.io/netnorth/
 
 
 NetNorth
@@ -22,3 +26,7 @@ Formatting: Changing text color, underlining, and highlighting.
 Project saving: Projects are saved in the main menu.
 Export and import: Saving projects to JSON, as well as PNG/JPG formats.
 Graph building animation: This feature allows you to review all the work done in an accelerated playback mode.
+
+  https://anorthosint.github.io/netnorth/
+  https://anorthosint.github.io/netnorth/
+  https://anorthosint.github.io/netnorth/
