@@ -6,21 +6,11 @@
 
 Без регистрации · Без серверов · Полная приватность данных
 
-### [Открыть NetNorth ↗](https://github.io)
-
-![Version](https://shields.io)
-![Storage](https://shields.io)
-![Stack](https://shields.io)
+### [Открыть NetNorth ↗](https://anorthosint.github.io/netnorth/)
 
 </div>
 
 ---
-
-<div align="center">
-  <img src="assets/workspace.png" alt="NetNorth — рабочее пространство" width="100%">
-</div>
-
-<br>
 
 ## О проекте
 
@@ -48,23 +38,11 @@
 
 ---
 
-## Интерфейс и экспорт в один файл
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/start.png" alt="Стартовый экран NetNorth" width="100%">
-      <br><sub><b>Минималистичный старт</b> — быстрый доступ к проектам и настройкам</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/export.png" alt="Окно экспорта NetNorth" width="100%">
-      <br><sub><b>Экспорт в 4 форматах</b> — PNG, JPG, JSON и интерактивный HTML</sub>
-    </td>
-  </tr>
-</table>
+## Экспорт и обмен в один файл
 
 * **Интерактивный HTML-отчёт:** экспортируйте схему в один автономный `.html` файл. Получатель сможет сразу открыть его в браузере в режиме просмотра с зумом или нажать **«Редактировать в NetNorth»**, чтобы продолжить работу у себя.
 * **Мгновенный импорт (Drag & Drop):** перетащите `.html` или `.json` файл проекта в любое место окна NetNorth — схема моментально развернётся со всеми изображениями, стилями и заметками.
+* **Экспорт изображений и резервных копий:** сохранение в `PNG` (с копированием в буфер обмена), `JPG` и `JSON`.
 
 ---
 
@@ -96,5 +74,5 @@
 ---
 
 <div align="center">
-  <sub>Сделано для наглядных расследований и чистой визуализации данных · <a href="https://github.io">NetNorth</a></sub>
+  <sub>Сделано для наглядных расследований и чистой визуализации данных · <a href="https://anorthosint.github.io/netnorth/">NetNorth</a></sub>
 </div>
